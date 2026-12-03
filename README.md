@@ -41,11 +41,7 @@ A secondary persona (new-to-credit users) is deliberately left out of the MVP an
 
 ## Prototype
 
-Three key screens showing the core flow: see what you owe, understand what to do next, and act.
-
-| Debt Map | Negotiation Kit | Loan Details and Recommended Pathway |
-|---|---|---|
-| ![Unified Debt Map](assets/screen-1-debt-map.png) | ![Negotiation Kit](assets/screen-2-negotiation-kit.png) | ![Loan Details](assets/screen-3-loan-details.png) |
+https://www.figma.com/proto/3IdpuT0HkKEAnmuSdyZtNC/Untitled?node-id=4-55&t=K7nn1L5PIBjlKLUx-1
 
 ## Product Strategy
 

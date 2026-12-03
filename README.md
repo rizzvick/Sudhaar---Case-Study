@@ -8,7 +8,7 @@
 
 Read the complete product case study:
 
-[View Sudhaar Case Study (PDF)](Sudhaar-Case-Study.pdf)
+[View Sudhaar Case Study (PDF)](Sudhaar-Case-Study.pdf.pdf)
 ---
 
 ## The Problem

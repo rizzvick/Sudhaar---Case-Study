@@ -4,7 +4,7 @@
 
 **Author:** Ritvick Bharadwaj · B.Tech Mechanical Engineering, NSUT
 **Type:** Product case study (originally prepared for a product management take-home assignment)
-**Full write-up:** [sudhaar-case-study.pdf](sudhaar-case-study.pdf) · **Prototype:** [ https://www.figma.com/proto/3IdpuT0HkKEAnmuSdyZtNC/Untitled?node-id=14-4&t=K7nn1L5PIBjlKLUx-1 ]
+**Full write-up:** [sudhaar-case-study.pdf](sudhaar-case-study.pdf) ·
 ---
 
 ## The Problem
